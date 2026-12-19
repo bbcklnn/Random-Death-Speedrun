@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "bee_kill": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:bee"
+        }
+      }
+    },
+    "bee_sting": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d16_sting", "expected": true }
+            ]
+          },
+          "source_entity": {
+            "type": "minecraft:bee"
+          }
+        }
+      }
+    },
+    "poison_damage": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d16_poison", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "bee_kill", "bee_sting" ],
+    [ "bee_kill", "poison_damage" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d16"
+  }
+}

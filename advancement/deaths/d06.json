@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "zombie": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:zombie"
+        }
+      }
+    },
+    "zombie_villager": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:zombie_villager"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "zombie", "zombie_villager" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d06"
+  }
+}

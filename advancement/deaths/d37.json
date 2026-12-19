@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "spider_kill": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:cave_spider"
+        }
+      }
+    },
+    "spider_hit": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "minecraft:cave_spider"
+          }
+        }
+      }
+    },
+    "poison_damage": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d16_poison", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "spider_kill", "spider_hit" ],
+    [ "spider_kill", "poison_damage" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d37"
+  }
+}

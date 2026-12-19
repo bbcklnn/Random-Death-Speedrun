@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "crystal_no_owner": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:explosion_unowned", "expected": true }
+            ]
+          }
+        }
+      }
+    },
+    "crystal_by_player": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d14", "expected": true }
+            ]
+          },
+          "source_entity": {
+            "type": "minecraft:player"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "crystal_no_owner", "crystal_by_player" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d33"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "self_hurt": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d43", "expected": true }
+            ]
+          },
+          "source_entity": {
+            "type": "minecraft:player"
+          }
+        }
+      }
+    },
+    "self_dealt": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:player"
+        },
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d43", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "self_hurt" ],
+    [ "self_dealt" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d43"
+  }
+}

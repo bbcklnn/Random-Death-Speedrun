@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "puffer_kill": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:pufferfish"
+        }
+      }
+    },
+    "puffer_hit": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "minecraft:pufferfish"
+          }
+        }
+      }
+    },
+    "poison_damage": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d16_poison", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "puffer_kill", "puffer_hit" ],
+    [ "puffer_kill", "poison_damage" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d50"
+  }
+}

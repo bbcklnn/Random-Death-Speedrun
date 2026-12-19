@@ -1,0 +1,37 @@
+{
+  "criteria": {
+    "tnt_by_player": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d14", "expected": true }
+            ]
+          },
+          "source_entity": {
+            "type": "minecraft:player"
+          }
+        }
+      }
+    },
+    "tnt_no_owner": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:explosion_unowned", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "tnt_by_player", "tnt_no_owner" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d14"
+  }
+}

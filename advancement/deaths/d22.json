@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "wither_skeleton": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:wither_skeleton"
+        }
+      }
+    },
+    "wither_effect": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d22", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "wither_skeleton", "wither_effect" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d22"
+  }
+}

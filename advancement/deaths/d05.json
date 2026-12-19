@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:skeleton"
+        },
+        "killing_blow": {
+          "tags": [
+            { "id": "minecraft:is_projectile", "expected": true }
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "deathrace:hit/d05"
+  }
+}

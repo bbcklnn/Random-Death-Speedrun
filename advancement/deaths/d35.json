@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "pillager": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:pillager"
+        }
+      }
+    },
+    "vindicator": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:vindicator"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "pillager", "vindicator" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d35"
+  }
+}

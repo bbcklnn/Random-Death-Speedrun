@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "witch_kill": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:witch"
+        }
+      }
+    },
+    "witch_hit": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "minecraft:witch"
+          }
+        }
+      }
+    },
+    "poison_damage": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d16_poison", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "witch_kill", "witch_hit" ],
+    [ "witch_kill", "poison_damage" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d34"
+  }
+}

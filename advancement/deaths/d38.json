@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "stray": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:stray"
+        }
+      }
+    },
+    "husk": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:husk"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "stray", "husk" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d38"
+  }
+}

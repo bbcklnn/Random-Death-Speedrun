@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "dragon_kill": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:ender_dragon"
+        }
+      }
+    },
+    "dragon_breath": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d29", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "dragon_kill", "dragon_breath" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d29"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "guardian": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:guardian"
+        }
+      }
+    },
+    "elder_guardian": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:elder_guardian"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "guardian", "elder_guardian" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d49"
+  }
+}

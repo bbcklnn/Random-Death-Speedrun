@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "hurt": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              { "id": "deathrace:d15", "expected": true }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "deathrace:hit/d15"
+  }
+}

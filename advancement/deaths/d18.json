@@ -1,0 +1,15 @@
+{
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:blaze"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "deathrace:hit/d18"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "llama": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:llama"
+        }
+      }
+    },
+    "trader_llama": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:trader_llama"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "llama", "trader_llama" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d46"
+  }
+}

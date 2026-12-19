@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "piglin": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:piglin"
+        }
+      }
+    },
+    "piglin_brute": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:piglin_brute"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [ "piglin", "piglin_brute" ]
+  ],
+  "rewards": {
+    "function": "deathrace:hit/d20"
+  }
+}
