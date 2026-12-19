@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:explosion",
+    "minecraft:player_explosion"
+  ]
+}
